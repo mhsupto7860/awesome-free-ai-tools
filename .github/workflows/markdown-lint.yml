@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   markdownlint:
-    name: Lint Markdown
+    name: Markdown lint
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
