@@ -129,6 +129,7 @@ Writing assistance, grammar feedback, and productivity tools.
 - **[DeepL Write](https://www.deepl.com/write)** ([free terms](https://www.deepl.com/en/terms-of-use?tab=free)) — Writing and phrasing suggestions. _Access:_ Free; up to 1,500 characters per request. Review provider terms for content processing.
 - **[Grammarly](https://www.grammarly.com/)** ([plans](https://www.grammarly.com/plans)) — Writing feedback and proofreading. _Access:_ Free; 100 AI prompts/month; advanced features are paid.
 - **[LanguageTool](https://languagetool.org/)** — Grammar, spelling, and style checking. _Access:_ Free account; advanced suggestions require Premium.
+- **[Lead Scorer MCP](https://lead-scorer.com/mcp-server)** ([pricing](https://lead-scorer.com/#pricing)) — Connect an AI agent to draft and schedule approved LinkedIn content, monitor market conversations, qualify prospects, and track opportunities. _Access:_ Freemium; standard MCP access with the free CRM, Content Studio in early access, and credits for some enrichment actions.
 - **[QuillBot](https://quillbot.com/)** ([plans](https://quillbot.com/premium)) — Paraphrasing and writing assistance. _Access:_ Free; 125-word paraphrasing limit and feature restrictions.
 
 ## 🎧 Audio & Video
