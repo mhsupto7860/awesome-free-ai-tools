@@ -360,6 +360,14 @@
     "type": "Hosted"
   },
   {
+    "name": "Lead Scorer MCP",
+    "category": "Writing & Productivity",
+    "description": "Connect an AI agent to draft and schedule approved LinkedIn content, monitor market conversations, qualify prospects, and track opportunities.",
+    "access": "Freemium; standard MCP access with the free CRM, Content Studio in early access, and credits for some enrichment actions.",
+    "url": "https://lead-scorer.com/mcp-server",
+    "type": "Hosted"
+  },
+  {
     "name": "QuillBot",
     "category": "Writing & Productivity",
     "description": "Paraphrasing and writing assistance.",
