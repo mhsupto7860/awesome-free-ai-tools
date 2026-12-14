@@ -104,6 +104,14 @@
     "type": "Hosted"
   },
   {
+    "name": "Pepys Transcribe",
+    "category": "Audio & Video",
+    "description": "Turn uploaded audio and video or supported media links into timestamped transcripts.",
+    "access": "60 non-expiring transcription minutes at signup; no card required. Additional credits are pay-as-you-go.",
+    "url": "https://pepys.co/",
+    "type": "Hosted"
+  },
+  {
     "name": "Suno",
     "category": "Audio & Video",
     "description": "AI music generation.",
