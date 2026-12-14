@@ -138,6 +138,7 @@ Speech recognition, voice generation, and AI-assisted media creation.
 - **[Adobe Podcast](https://podcast.adobe.com/)** ([plan limits](https://podcast.adobe.com/plans)) — Browser-based podcast recording and speech enhancement. _Access:_ Free plan; Enhance Speech files up to 30 minutes and 1 hour/day; Studio projects up to 30 minutes and 2 downloads/day.
 - **[Descript](https://www.descript.com/)** ([pricing](https://www.descript.com/pricing)) — Edit audio and video by editing transcripts, with AI-assisted production tools. _Access:_ Free plan; 1 media hour/month and 100 one-time AI credits; AI features are limited.
 - **[ElevenLabs](https://elevenlabs.io/)** ([pricing](https://elevenlabs.io/pricing)) — AI voice generation and audio tools. _Access:_ Free plan; 10,000 monthly credits; commercial licensing requires a paid plan.
+- **[Pepys Transcribe](https://pepys.co/)** ([pricing](https://pepys.co/pricing)) — Turn uploaded audio and video or supported media links into timestamped transcripts. _Access:_ 60 non-expiring transcription minutes at signup; no card required. Additional credits are pay-as-you-go.
 - **[Suno](https://suno.com/)** ([pricing](https://suno.com/pricing)) — AI music generation. _Access:_ Free plan; 50 song credits/day; no monthly downloads or commercial rights.
 - **[Whisper](https://github.com/openai/whisper)** ([license](https://github.com/openai/whisper/blob/main/LICENSE)) — Open-source speech recognition model. _Access:_ MIT; local compute required.
 
