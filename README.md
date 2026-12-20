@@ -130,6 +130,7 @@ Writing assistance, grammar feedback, and productivity tools.
 - **[Grammarly](https://www.grammarly.com/)** ([plans](https://www.grammarly.com/plans)) — Writing feedback and proofreading. _Access:_ Free; 100 AI prompts/month; advanced features are paid.
 - **[LanguageTool](https://languagetool.org/)** — Grammar, spelling, and style checking. _Access:_ Free account; advanced suggestions require Premium.
 - **[QuillBot](https://quillbot.com/)** ([plans](https://quillbot.com/premium)) — Paraphrasing and writing assistance. _Access:_ Free; 125-word paraphrasing limit and feature restrictions.
+- **[ReMynd](https://remyndai.com/)** — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. _Access:_ Free plan; MCP support on the free plan.
 
 ## 🎧 Audio & Video
 
