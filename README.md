@@ -155,6 +155,7 @@ Projects and software for running or working with AI models locally.
 
 Platforms for experimenting with models, accessing APIs, and building AI applications.
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** ([documentation](https://docs.ai.dtok.io)) — MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing. _Access:_ Open source (MIT); free to self-host; upstream model usage is billed by the providers you connect.
 - **[Google AI Studio](https://aistudio.google.com/)** ([Gemini API pricing](https://aistudio.google.com/docs/pricing)) — Prototype with Gemini models and developer tools. _Access:_ Free tier for selected models; quotas and data-use terms apply.
 - **[Hugging Face](https://huggingface.co/)** ([pricing](https://huggingface.co/pricing)) — Model hosting, datasets, and machine-learning collaboration. _Access:_ Free Hub access; hosted inference requires credits.
 - **[OpenRouter](https://openrouter.ai/)** ([pricing](https://openrouter.ai/pricing)) — Unified API access to multiple AI models. _Access:_ Free models available; paid model usage is billed.
