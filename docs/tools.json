@@ -48,6 +48,14 @@
     "type": "Hosted"
   },
   {
+    "name": "ai-panel",
+    "category": "AI Model & Developer Platforms",
+    "description": "MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.",
+    "access": "Open source (MIT); free to self-host; upstream model usage is billed by the providers you connect.",
+    "url": "https://github.com/ai-dashboad/ai-panel",
+    "type": "Open source"
+  },
+  {
     "name": "Google AI Studio",
     "category": "AI Model & Developer Platforms",
     "description": "Prototype with Gemini models and developer tools.",
