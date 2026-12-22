@@ -320,6 +320,14 @@
     "type": "Hosted"
   },
   {
+    "name": "Health Vietnam",
+    "category": "Research & Learning",
+    "description": "Multilingual evidence-based health reference featuring 60 browser-private clinical calculators, 52 health quizzes, 5 Agent Skills, and a 12-tool zero-auth Remote MCP server.",
+    "access": "Free; zero-auth public access with fair-use limits (educational reference only, Zero-PHI).",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "type": "Hosted"
+  },
+  {
     "name": "ResearchRabbit",
     "category": "Research & Learning",
     "description": "Discover related academic papers and visualize citation and reference networks.",
