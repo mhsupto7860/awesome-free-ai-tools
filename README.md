@@ -84,6 +84,7 @@ Tools for general-purpose chat, reasoning, research, and everyday assistance.
 - **[Microsoft Copilot](https://copilot.cloud.microsoft/)** — AI assistant integrated with Microsoft's services. _Access:_ Free access; availability and limits vary. [Free vs. paid](https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365).
 
 - **[Perplexity](https://www.perplexity.ai/)** — Answer engine for web-assisted research. _Access:_ Free plan; limits apply. [Plans](https://www.perplexity.ai/enterprise/pricing).
+- **[Seb AI](https://sebaioffical.lovable.app)** — Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API available, tools+reasoning supported, models trained by Seb AI Inc. _Access:_ Free access; premium models available.
 
 ## 💻 Coding & Developer Tools
 

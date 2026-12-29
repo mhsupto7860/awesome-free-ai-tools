@@ -48,6 +48,14 @@
     "type": "Hosted"
   },
   {
+    "name": "Seb AI",
+    "category": "AI Assistants & Chatbots",
+    "description": "Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API available, tools+reasoning supported, models trained by Seb AI Inc.",
+    "access": "Free access; premium models available.",
+    "url": "https://sebaioffical.lovable.app",
+    "type": "Hosted"
+  },
+  {
     "name": "Google AI Studio",
     "category": "AI Model & Developer Platforms",
     "description": "Prototype with Gemini models and developer tools.",
