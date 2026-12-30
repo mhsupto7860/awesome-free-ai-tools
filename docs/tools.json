@@ -296,6 +296,14 @@
     "type": "Open source"
   },
   {
+    "name": "Altworthy MCP",
+    "category": "Research & Learning",
+    "description": "Compare alternatives to Big Tech apps using dated ownership, pricing and licensing sources.",
+    "access": "Free for 1,000 product results per person or address each day.",
+    "url": "https://altworthy.com/agents",
+    "type": "Hosted"
+  },
+  {
     "name": "Consensus",
     "category": "Research & Learning",
     "description": "Search and explore research papers.",
