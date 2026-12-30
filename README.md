@@ -116,6 +116,7 @@ AI image generation, visual creation, and design tools.
 
 Tools for academic discovery, literature review, source-grounded research, and learning.
 
+- **[Altworthy MCP](https://altworthy.com/agents)** — Compare alternatives to Big Tech apps using dated ownership, pricing and licensing sources. _Access:_ Free for 1,000 product results per person or address each day.
 - **[Consensus](https://consensus.app/)** ([plan details](https://help.consensus.app/en/articles/10087865-subscription-plans)) — Search and explore research papers. _Access:_ Free tier; research usage limits apply.
 - **[Elicit](https://elicit.com/)** ([pricing](https://elicit.com/pricing)) — AI-assisted academic literature discovery and review. _Access:_ Free Basic plan; agent/report limits apply.
 - **[Gemini Notebook](https://notebook.google.com/)** ([plans](https://notebook.google/plans)) — Research and note-taking grounded in sources you provide. _Access:_ Free standard plan; usage limits apply.
